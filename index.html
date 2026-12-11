@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d10">
+<meta name="description" content="The Smokehouse — private, exclusive and discreet membership information.">
+<title>The Smokehouse | Discreet Dungeon Location</title>
+<style>
+:root{--bg:#100d10;--panel:#1a151a;--panel2:#211a20;--gold:#f3c96b;--gold2:#d7b56d;--rose:#d98b9a;--cream:#f4eee7;--muted:#b9adb3;--line:rgba(215,181,109,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#38252c 0%,#100d10 55%);color:var(--cream);font-family:Georgia,"Times New Roman",serif;line-height:1.7}
+a{color:var(--gold)}.wrap{width:min(1100px,92%);margin:auto}
+header{min-height:76vh;display:grid;place-items:center;text-align:center;padding:90px 18px 70px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+header:before,header:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(215,181,109,.12);transform:rotate(45deg);pointer-events:none}
+header:before{left:-250px;top:15%}header:after{right:-250px;bottom:-10%}
+.kicker{letter-spacing:.32em;text-transform:uppercase;color:var(--rose);font:12px Arial,sans-serif}
+h1{font-size:clamp(3.2rem,10vw,7rem);line-height:.95;letter-spacing:.08em;margin:20px 0;color:var(--cream);text-shadow:0 5px 35px #000}
+.gold{color:var(--gold)}.subtitle{font-style:italic;color:var(--rose);font-size:1.1rem;letter-spacing:.12em}
+.intro{max-width:650px;margin:24px auto 0;color:var(--muted)}
+nav{position:sticky;top:0;z-index:5;background:rgba(16,13,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:center;gap:clamp(12px,3vw,34px);padding:14px 0;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--cream);font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+.eyebrow{text-align:center;color:var(--rose);font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+h2{text-align:center;color:var(--gold);font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:.05em;margin:8px 0 14px}
+.lead{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 34px}
+.notice{max-width:850px;margin:30px auto 0;background:linear-gradient(135deg,#241b22,#171318);border:1px solid var(--line);border-left:3px solid var(--rose);padding:26px 30px;border-radius:4px}
+.notice strong{color:var(--rose);letter-spacing:.08em}
+.notice p:last-child{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);padding:27px 22px;border-radius:5px;position:relative;display:flex;flex-direction:column;min-height:300px}
+.card.featured{border-color:var(--gold);box-shadow:0 0 35px rgba(215,181,109,.1)}
+.tag{font:10px Arial,sans-serif;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;min-height:18px}
+.card h3{font-size:1.15rem;color:var(--rose);margin:12px 0}
+.price{font-size:2.25rem;color:var(--gold);margin:2px 0 18px;white-space:nowrap}
+.card ul{padding-left:18px;color:var(--muted);font-size:.95rem;margin:0 0 20px}
+.card li{margin:7px 0}.smallprint{font-size:.88rem;color:var(--gold2);text-align:center;font-style:italic;margin:26px auto 0}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.panel{background:var(--panel);border:1px solid var(--line);padding:28px;border-radius:5px}
+.panel h3{color:var(--rose);margin-top:0;font-size:1.2rem}
+.panel ul{padding-left:20px;color:var(--muted)}.panel li{padding:4px 0}
+.rules{max-width:820px;margin:30px auto 0;counter-reset:rule;list-style:none;padding:0}
+.rules li{counter-increment:rule;padding:15px 18px 15px 58px;border-bottom:1px solid var(--line);position:relative;color:var(--muted)}
+.rules li:before{content:counter(rule,decimal-leading-zero);position:absolute;left:15px;color:var(--gold);font:12px Arial,sans-serif;top:19px;letter-spacing:.08em}
+.privacy{text-align:center;max-width:800px;margin:30px auto 0;background:#21171d;border:1px solid rgba(217,139,154,.35);padding:30px;border-radius:5px}
+.privacy strong{color:var(--gold);letter-spacing:.04em}
+footer{text-align:center;padding:60px 18px 70px;background:#0b090b}
+footer h2{margin:0 0 8px}footer p{color:var(--rose);font-style:italic}footer .fine{color:var(--gold2);font-size:.9rem;max-width:720px;margin:20px auto}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){header{min-height:65vh}.grid,.columns{grid-template-columns:1fr}.card{min-height:0}section{padding:58px 0}.notice,.panel{padding:22px}nav .wrap{gap:12px}nav a{font-size:10px}}
+</style>
+</head>
+<body>
+<header id="home">
+  <div class="wrap">
+    <div class="kicker">Private membership • By arrangement</div>
+    <h1>THE <span class="gold">SMOKEHOUSE</span></h1>
+    <div class="subtitle">Discreet Dungeon Location</div>
+    <p class="intro">Private • Exclusive • Discreet<br><br>A private membership setting built around clear communication, mutual respect, privacy and consent.</p>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#requirements">Requirements</a><a href="#membership">Membership</a><a href="#extras">Extras</a><a href="#equipment">Equipment</a><a href="#rules">House Rules</a><a href="#privacy">Privacy</a>
+</div></nav>
+<main>
+<section id="requirements"><div class="wrap">
+  <div class="eyebrow">Before proceeding</div><h2>🔒 Membership Requirements</h2>
+  <div class="notice"><strong>PLEASE READ BEFORE PROCEEDING</strong>
+    <p>New members must obtain a valid <b class="gold">Membership Access Code</b> and review and sign the Dominatrix's Slave Contract Agreement before any VIP session can be arranged.</p>
+    <p>Membership access is required to receive the benefits and privileges associated with your selected membership tier.</p>
+    <p>All arrangements are subject to confirmation and mutual agreement. Membership or a signed agreement does not replace ongoing, freely given consent.</p>
+  </div>
+</div></section>
+<section id="membership"><div class="wrap">
+  <div class="eyebrow">Select your access duration</div><h2>👑 VIP Membership Options</h2>
+  <p class="lead">Choose the membership that best suits your preferred access duration.</p>
+  <div class="grid">
+    <article class="card"><div class="tag">01 / Day access</div><h3>One-Day VIP Access</h3><div class="price">$500.00</div><ul><li>Valid for 1 day</li><li>VIP session access</li></ul></article>
+    <article class="card featured"><div class="tag">🏆 Best seller</div><h3>One-Month VIP Access</h3><div class="price">$1,000.00</div><ul><li>Valid for 1 month</li><li>VIP session privileges</li><li>Exclusive complimentary extras</li></ul></article>
+    <article class="card"><div class="tag">03 / Extended access</div><h3>Nine-Month VIP Access</h3><div class="price">$1,500.00</div><ul><li>Valid for 9 months</li><li>Extended VIP membership privileges</li></ul></article>
+    <article class="card"><div class="tag">04 / Long-term access</div><h3>Lifetime VIP Access</h3><div class="price">$2,000.00</div><ul><li>Lifetime membership access</li><li>Long-term VIP membership privileges</li></ul></article>
+  </div>
+  <p class="smallprint">All prices, benefits, and access conditions must be confirmed in writing before payment. No payment guarantees a session or a particular date.</p>
+</div></section>
+<section id="extras"><div class="wrap">
+  <div class="eyebrow">Included where confirmed</div><h2>🎁 Exclusive Complimentary Extras</h2>
+  <p class="lead">Eligible membership packages may include the following, subject to written confirmation and availability.</p>
+  <div class="panel"><ul><li>Private dungeon room accommodation</li><li>One leather gear set (top, bottom, gloves, and boots)</li><li>Three bottles of personal lubricant</li><li>One BDSM equipment set</li><li>Complimentary drinks</li><li>Other agreed extras</li></ul></div>
+</div></section>
+<section id="equipment"><div class="wrap">
+  <div class="eyebrow">Collection overview</div><h2>🖤 BDSM Equipment Collection</h2>
+  <p class="lead">The equipment collection may include:</p>
+  <div class="columns">
+    <div class="panel"><ul><li>Cuffs and restraint straps</li><li>Ball and bit gags</li><li>Shibari and bondage ropes</li><li>Bondage tape</li><li>Blindfolds and hoods</li></ul></div>
+    <div class="panel"><ul><li>Collars, chokers, and body harnesses</li><li>Spanking and impact equipment</li><li>Nipple clamps and pumps</li><li>Candles for wax play</li></ul></div>
+  </div>
+  <p class="smallprint">Equipment and activities are subject to availability, safety requirements, and mutual consent. Safe-use discussions and agreed limits come first.</p>
+</div></section>
+<section id="rules"><div class="wrap">
+  <div class="eyebrow">Respect is essential</div><h2>📌 Important House Rules</h2>
+  <p class="lead">Please respect the following arrangements:</p>
+  <ol class="rules">
+    <li>VIP sessions are generally scheduled weekly, subject to availability.</li>
+    <li>Respect, proper conduct, and communication are expected at all times.</li>
+    <li>Photography and video recording are strictly prohibited unless expressly authorized in writing by everyone involved.</li>
+    <li>All activities must be consensual, with boundaries and limits respected.</li>
+    <li>Either party may pause or stop an activity at any time, without pressure or penalty.</li>
+  </ol>
+</div></section>
+<section id="privacy"><div class="wrap">
+  <div class="eyebrow">Your privacy matters</div><h2>🔐 Privacy &amp; Discretion</h2>
+  <div class="privacy"><p>Your privacy is important. All session arrangements are handled discreetly.</p><strong>NO UNAUTHORIZED PHOTOGRAPHY, FILMING, OR RECORDING IS PERMITTED.</strong></div>
+</div></section>
+</main>
+<footer><h2>🖤 THE <span class="gold">SMOKEHOUSE</span></h2><p>Discretion. Respect. Mutual Consent.</p><div class="fine">Please review all membership terms, pricing, and arrangements before proceeding. Confirm the provider's identity, location, inclusions, cancellation terms, and payment recipient independently before sending money.</div><div class="kicker">Private • Exclusive • Discreet</div></footer>
+</body></html>
